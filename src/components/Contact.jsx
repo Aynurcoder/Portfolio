@@ -1,5 +1,5 @@
 import React from "react";
-import { FaEnvelope, FaPhone, FaMapMarkedAlt } from 'react-icons/fa';
+import { FaEnvelope, FaPhone, FaMapMarkedAlt,FaGithub,FaTelegram,FaFacebook,FaTwitter,FaInstagram, FaTiktok} from 'react-icons/fa';
 
 const Contact=()=>{
     return(
@@ -15,6 +15,26 @@ const Contact=()=>{
                             <a href="mailto:youremail@example.com" className="hover:underline">aynurcoder@gmail.com</a>
                             </div>
                             <div className="mb-4">
+                            <FaGithub className="inline-block text-green-400 mr-2"></FaGithub>
+                           <span>https://github.com/Aynurcoder</span>
+                            </div>
+                            <div className="mb-4">
+                            <FaTelegram className="inline-block text-green-400 mr-2"></FaTelegram>
+                           <span>@ay_tech_community</span>
+                            </div>
+                             <div className="mb-4">
+                            <FaInstagram className="inline-block text-green-400 mr-2"></FaInstagram>
+                           <span>@moonray04</span>
+                            </div>
+                            <div className="mb-4">
+                            <FaTwitter className="inline-block text-green-400 mr-2"></FaTwitter>
+                           <span>@moonray1104</span>
+                            </div>
+                             <div className="mb-4">
+                            <FaTiktok className="inline-block text-green-400 mr-2"></FaTiktok>
+                           <span>@ay_tech_community</span>
+                            </div>
+                             <div className="mb-4">
                             <FaPhone className="inline-block text-green-400 mr-2"></FaPhone>
                            <span>+993 64121665</span>
                             </div>
